@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ares Weaponry & Inventory System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="inventory-app">
+        <h1>Ares-1 Supply Depot</h1>
+
+        <div class="stats-bar">
+            <p id="total-items">Total Parts: 0</p>
+            <button id="filter-low">Show Low Stock Only</button>
+        </div>
+
+        <div id="inventory-list" class="inventory-grid">
+            <div class="item-card"></div>
+            <div class="item-card low-stock"></div>
+        </div>
+        <div id="display-inventory">
+            <button id="show-all">Show All Inventory</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
